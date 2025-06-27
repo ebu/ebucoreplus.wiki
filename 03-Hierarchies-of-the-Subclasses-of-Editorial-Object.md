@@ -3,4 +3,4 @@ EditorialObject is one of the most important classes. It can be subclassed to mo
 For example: a Serial is a subclass of EditorialGroup, which is a subclass of EditorialObject. The Serial inherits the attribute "hasContributor" from EditorialObject. Also, a Programme is a subclass of EditorialWork, which is a subclass of EditorialObject. The Programme inherits the attribute "hasContributor" from EditorialObject. Furthermore, the Programme adds the property "isEpisodeOf" pointing to EditorialGroup.
 
 The subclassing tree of EditorialObject is shown together with the set of object properties in the following graphic. 
-![image](https://github.com/ebu/ebucoreplus/assets/80782611/eae19ff4-2347-45bd-8ab4-0ec201ea09df)
+![image](https://github.com/user-attachments/assets/a7140430-4c4e-4a7e-8f95-dfdffe3e16e9)
